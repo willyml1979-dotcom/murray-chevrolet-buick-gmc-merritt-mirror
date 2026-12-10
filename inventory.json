@@ -1,7 +1,7 @@
 {
   "dealership": "Murray Chevrolet Buick Gmc Merritt",
-  "generated_at": "2026-11-18T22:25:02",
-  "vehicle_count": 81,
+  "generated_at": "2026-12-09T20:54:12",
+  "vehicle_count": 85,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -169,8 +169,8 @@
     },
     {
       "name": "New2026ChevroletColorado4WD4WD Trail Boss",
-      "vin": "1GCPTEEK7T1331380",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/a0bf0942921f.html",
+      "vin": "1GCPTEEK8T1328343",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/d4ac7d209afb.html",
       "condition": "new"
     },
     {
@@ -198,9 +198,15 @@
       "condition": "new"
     },
     {
-      "name": "New2026ChevroletSilverado 15004WDCustom",
+      "name": "New2026ChevroletSilverado 15004WDCustom *CREW CAB | DEMO SPECIAL*",
       "vin": "3GCPKBEK9TG372886",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/765ec6920d1a.html",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/9928a99e10b2.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026ChevroletSilverado 15004WDCustom *CREW CAB | DEMO SPECIAL*",
+      "vin": "3GCPKBEK9TG372886",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/9b6ac959f6e7.html",
       "condition": "new"
     },
     {
@@ -210,15 +216,15 @@
       "condition": "new"
     },
     {
-      "name": "New2026ChevroletSilverado 15004WDCustom Trail Boss",
-      "vin": "3GCUKCED1TG318122",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/78d92704c58f.html",
+      "name": "New2026ChevroletSilverado 15004WDLT",
+      "vin": "1GCUKDED7TZ445561",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/1e13b217f458.html",
       "condition": "new"
     },
     {
       "name": "New2026ChevroletSilverado 15004WDLT",
-      "vin": "1GCUKDED7TZ445561",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/1e13b217f458.html",
+      "vin": "1GCUKDED9TZ570304",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/ea64647d0f66.html",
       "condition": "new"
     },
     {
@@ -294,12 +300,6 @@
       "condition": "new"
     },
     {
-      "name": "New2026GMCCanyon4WDDenali",
-      "vin": "1GTP2FEK4T1333919",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/9d7d08b93373.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026GMCCanyon4WDElevation",
       "vin": "1GTP2BEK6T1298115",
       "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/955d484708fc.html",
@@ -307,14 +307,8 @@
     },
     {
       "name": "New2026GMCSierra 15004WDAT4",
-      "vin": "3GTUUEEL7TG424216",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/b49c2f7c79bf.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026GMCSierra 15004WDDenali",
-      "vin": "3GTUUGED1TG411367",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/30631afbffc6.html",
+      "vin": "1GTUUEE80TZ559985",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/1614c75bd50d.html",
       "condition": "new"
     },
     {
@@ -372,12 +366,6 @@
       "condition": "new"
     },
     {
-      "name": "New2026GMCSierra 3500HD4WDSLT",
-      "vin": "1GT4UUEY7TF256410",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/bfc242650f52.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026GMCTerrainAWDAWD AT4",
       "vin": "3GKALYEG0TL508982",
       "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/18faf5bad7ee.html",
@@ -405,6 +393,12 @@
       "name": "New2026GMCYukon XL4WDDenali",
       "vin": "1GKS2JK89TR437172",
       "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/c88a59f47796.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletColorado4WD4WD Trail Boss",
+      "vin": "1GCPTEEE7V1132990",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/334797afa90a.html",
       "condition": "new"
     },
     {
@@ -439,8 +433,14 @@
     },
     {
       "name": "New2027ChevroletEquinox EVAWDLT1 w/PCY",
-      "vin": "3GN7DMRR5VS108357",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/c88f6cc084ca.html",
+      "vin": "3GN7DMRR9VS122035",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/7302c3366898.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027ChevroletSilverado 15004WDHigh Country",
+      "vin": "3GCUKDE86VG123788",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/b006bfe40bca.html",
       "condition": "new"
     },
     {
@@ -468,9 +468,27 @@
       "condition": "new"
     },
     {
+      "name": "New2027GMCAcadiaAWDAT4",
+      "vin": "1GKEMPKS0VJ204398",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/4fe0aa4276b7.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027GMCAcadiaAWDAT4",
+      "vin": "1GKEMPKSXVJ209253",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/f932a3157ffd.html",
+      "condition": "new"
+    },
+    {
       "name": "New2027GMCCanyon4WDAT4",
       "vin": "1GTP2DEE7V1115667",
       "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/90da285ff058.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027GMCSierra 15004WDDenali",
+      "vin": "3GTUULE80VG118123",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/a346d6d31bef.html",
       "condition": "new"
     },
     {
@@ -481,14 +499,20 @@
     },
     {
       "name": "New2027GMCTerrainAWDAWD Elevation",
-      "vin": "3GKALUEG0VL115771",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/84ecedd9a68d.html",
+      "vin": "3GKALUEG4VL166688",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/4755e5601e65.html",
       "condition": "new"
     },
     {
-      "name": "New2027GMCTerrainAWDAWD Elevation",
-      "vin": "3GKALUEG4VL166688",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/4755e5601e65.html",
+      "name": "New2027GMCTerrainAWDAWD Elevation *DEMO SPECIAL*",
+      "vin": "3GKALUEG0VL115771",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/93d4bf16a557.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027GMCTerrainAWDAWD Elevation *DEMO SPECIAL*",
+      "vin": "3GKALUEG0VL115771",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/new/59e09af5c492.html",
       "condition": "new"
     }
   ]
