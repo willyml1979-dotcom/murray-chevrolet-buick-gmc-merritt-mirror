@@ -1,20 +1,20 @@
 {
   "dealership": "Murray Chevrolet Buick Gmc Merritt",
-  "generated_at": "2026-12-09T20:54:12",
-  "vehicle_count": 85,
+  "generated_at": "2026-12-10T20:04:12",
+  "vehicle_count": 83,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Used2014Ram15004WDSport *LOCAL TRADE | NEW TIRES*",
-      "vin": "1C6RR7HT2ES340743",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/a574edd02359.html",
+      "name": "Used2014GMCSavana Cargo VanRWD2500 *LOW KMS*",
+      "vin": "1GTW7FCA7E1148614",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/7a3f1e0433a6.html",
       "condition": "used"
     },
     {
-      "name": "Used2014Ram15004WDSport *LOCAL TRADE | NEW TIRES*",
-      "vin": "1C6RR7HT2ES340743",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/0f48db98ce80.html",
+      "name": "Used2014GMCSavana Cargo VanRWD2500 *LOW KMS*",
+      "vin": "1GTW7FCA7E1148614",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/89a5bf0dfa31.html",
       "condition": "used"
     },
     {
@@ -24,27 +24,21 @@
       "condition": "used"
     },
     {
-      "name": "Used2017BuickEnclaveAWDPremium *LOW KMS | NO ACCIDENTS*",
-      "vin": "5GAKVCKD8HJ197535",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/b8e3bf6b4cb9.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2017BuickEnclaveAWDPremium *LOW KMS | NO ACCIDENTS*",
-      "vin": "5GAKVCKD8HJ197535",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/f0a1151b8124.html",
-      "condition": "used"
-    },
-    {
       "name": "Used2018HondaCivic SedanFWDLX",
       "vin": "2HGFC2F53JH002355",
       "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/134e70223305.html",
       "condition": "used"
     },
     {
-      "name": "Used2018Ram25004WDPower Wagon",
-      "vin": "3C6TR5EJ2JG105077",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/f422e30acbb6.html",
+      "name": "Used2019NissanFrontierRWDS",
+      "vin": "1N6BD0CT8KN707837",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/d3edc6b1ba04.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2020ChevroletSparkFWDLT",
+      "vin": "KL8CD6SA7LC407352",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/a087750eed3b.html",
       "condition": "used"
     },
     {
@@ -78,12 +72,6 @@
       "condition": "used"
     },
     {
-      "name": "Used2023ChevroletSilverado 15004WDRST",
-      "vin": "1GCUDEED2PZ198746",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/8d3cda52593e.html",
-      "condition": "used"
-    },
-    {
       "name": "Used2023GMCTerrainAWDDenali",
       "vin": "3GKALXEG4PL235531",
       "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/c7c891ce5dc3.html",
@@ -96,39 +84,33 @@
       "condition": "used"
     },
     {
-      "name": "Used2024ChevroletColorado4WD4WD Z71 *LOW KMS | ACCIDENT FREE*",
-      "vin": "1GCPTDEK2R1143661",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/8c164eb2fbe7.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2024ChevroletColorado4WD4WD Z71 *LOW KMS | ACCIDENT FREE*",
-      "vin": "1GCPTDEK2R1143661",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/db7356237e75.html",
-      "condition": "used"
-    },
-    {
       "name": "Used2024ChevroletSilverado 2500HD4WDCustom",
       "vin": "1GC4YME77RF249526",
       "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/622187ddff21.html",
       "condition": "used"
     },
     {
-      "name": "Used2024FordEscapeFWDPHEV",
+      "name": "Used2024ChevroletTraxFWDLT",
+      "vin": "KL77LHE28RC107207",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/e5959355d8ce.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2024FordEscapeFWDPHEV *PLUG IN HYBRID*",
       "vin": "1FMCU0E13RUA54249",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/c0b0863a6566.html",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/5a0c1942d641.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2024FordEscapeFWDPHEV *PLUG IN HYBRID*",
+      "vin": "1FMCU0E13RUA54249",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/f0a30ae14cda.html",
       "condition": "used"
     },
     {
       "name": "Used2024GMCTerrainAWDSLE",
-      "vin": "3GKALTEG8RL344263",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/92547493cb4f.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2024GMCTerrainAWDSLE",
-      "vin": "3GKALTEGXRL341638",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/53409f7f67fa.html",
+      "vin": "3GKALTEG2RL334716",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/3ed4868a4378.html",
       "condition": "used"
     },
     {
@@ -139,8 +121,14 @@
     },
     {
       "name": "Used2025NissanRogueAWDSV Moonroof",
-      "vin": "JN8BT3BB0SW162568",
-      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/f782919dcf7b.html",
+      "vin": "JN8BT3BB6SW164406",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/7fb28beebdaf.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2026ChevroletEquinoxAWDAWD LT",
+      "vin": "3GNAXPEG2TL509178",
+      "url": "https://willyml1979-dotcom.github.io/murray-chevrolet-buick-gmc-merritt-mirror/used/57ef380c6d79.html",
       "condition": "used"
     },
     {
